@@ -17,7 +17,7 @@ project getting in the way.
 <details>
 <summary><b>Watch the demo</b></summary>
 
-<!-- Add the demo video link here. -->
+<img width="506" height="554" alt="2026-12-07_15-45-23" src="https://github.com/user-attachments/assets/aba1c3ca-5b45-4b3b-befe-427e0a75a5cc" />
 
 </details>
 
